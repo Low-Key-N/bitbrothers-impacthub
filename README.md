@@ -1,5 +1,7 @@
 # BitBrothers ImpactHub
 
+Link To Project Doc: https://docs.google.com/document/d/1VHs6Ndv2A39DK-PFXRp4Gnp1xV4XRqrjPB-ba3tucCA/edit?usp=sharing
+
 BitBrothers ImpactHub is an internal platform for tracking Bit Brothers events, collaborations, fundraising efforts, workshops, and organizational impact across the semester.
 
 ## Purpose
